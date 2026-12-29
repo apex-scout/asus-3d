@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# Written by npm run model. The finished file is on the releases page.
+models/
+.DS_Store
+
+# Written by the scripts in parts/. The viewer reads public/packed instead.
+public/parts/
+parts/*/textures/*
+!parts/wheels/textures/tyre_sidewall_color.png

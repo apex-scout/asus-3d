@@ -1,0 +1,10 @@
+{
+  "side": { "position": [9, 1.05, 0.02], "target": [0, 0.68, 0.02], "fov": 18.5, "aspect": 1.5, "upright": { "position": [9, 1.05, 0.02], "target": [0.014, 0.308, 0.054], "fov": 54.1, "aspect": 0.46 } },
+  "front34": { "position": [-5.1, 1.55, 6.3], "target": [0, 0.62, 0.05], "fov": 21, "aspect": 1.5, "upright": { "position": [-2.8, 1.5, 7], "target": [0.191, 0.61, 0.075], "fov": 46.7, "aspect": 0.46 } },
+  "rear34": { "position": [5.4, 1.5, -6], "target": [0, 0.64, 0], "fov": 21, "aspect": 1.5, "upright": { "position": [3.6, 1.5, -6.6], "target": [-0.156, 0.607, -0.084], "fov": 50, "aspect": 0.46 } },
+  "top": { "position": [0.012, 10.5, 0], "target": [0, 0.6, 0], "fov": 18.5, "aspect": 1.5, "upright": { "position": [0, 10.5, -0.012], "target": [0, 0.6, 0.02], "fov": 31.5, "aspect": 0.46 } },
+  "cabin": { "position": [0.2, 1.17, -0.47], "target": [0.16, 0.84, 0.42], "fov": 66, "aspect": 1.4, "upright": { "position": [0.12, 1.17, -0.5], "target": [0.22, 0.79, 0.42], "fov": 74 } },
+  "seats": { "position": [0.1, 1.15, 0.3], "target": [0.36, 0.6, -0.45], "fov": 72, "aspect": 1.4, "upright": { "position": [0.1, 1.12, 0.28], "target": [0.32, 0.36, -0.9], "fov": 78 } },
+  "wheel": { "position": [3.1, 0.62, 2.35], "target": [0.78, 0.33, 1.2], "fov": 20, "aspect": 1.3 },
+  "free": { "position": [6, 2.9, 5.2], "target": [0, 0.58, 0], "fov": 23, "aspect": 1.5 }
+}

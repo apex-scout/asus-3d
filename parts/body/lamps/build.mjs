@@ -1,0 +1,2 @@
+// Builds every part of this parcel. The rear wing is built in ../tail/rear_wing.mjs. Run: node parts/body/lamps/build.mjs
+await import('./lamp_front.mjs'); await import('./lamp_rear.mjs'); await import('./fog_rear.mjs');

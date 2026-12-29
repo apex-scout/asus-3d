@@ -1,0 +1,35 @@
+{
+  "name": "ASUS",
+  "edition": "as it is",
+  "paint": "pepper_white",
+  "slots": {
+    "wing": "gp2",
+    "diffuser": "gp2",
+    "splitter": null,
+    "scoop": "rsi_c6_carbon",
+    "bonnet_vents": "rsi_c6_carbon",
+    "wheels": "protrack_one_anthracite",
+    "front_plate": "as_33_us"
+  },
+  "stance": {
+    "ride_height_front_mm": null,
+    "ride_height_rear_mm": null,
+    "camber_front": -3.1,
+    "camber_rear": -2.2
+  },
+  "placement_mm": {
+    "seat_l": [0, 0, 16],
+    "seat_r": [0, 0, 16],
+    "harness_l": { "move": [0, 0, 16], "still_z": -590, "full_z": -490 },
+    "harness_r": { "move": [0, 0, 16], "still_z": -590, "full_z": -490 },
+    "rear_floor:carpet": { "move": [0, -30, 70], "still_z": 480, "full_z": 690 },
+    "dash": { "move": [0, -22, 0], "still_z": 620, "full_z": 790 },
+    "door_cards:black_plastic": { "inward": 9, "still_y": 780, "full_y": 865 }
+  },
+  "cut_mm": {
+    "gap_liner": [
+      [[500, 885, 300], [720, 1300, 720]],
+      [[0, 460, 1580], [530, 515, 1920]]
+    ]
+  }
+}

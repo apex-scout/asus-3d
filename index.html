@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#93a3aa" />
+    <title>ASUS</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <header><h1 id="name" class="ui"></h1></header>
+    <canvas id="stage" tabindex="0" role="application" aria-label="3D view of the car. Arrow keys turn it, plus and minus zoom."></canvas>
+
+    <p id="loading" class="ui" role="status"></p>
+    <div id="fatal" class="ui" role="alert" hidden></div>
+
+    <aside id="setup" class="ui" aria-label="Setup" hidden>
+      <button type="button" id="setup-toggle" aria-expanded="false" aria-controls="setup-rows">Setup</button>
+      <div id="setup-rows"></div>
+      <p id="missing" hidden></p>
+    </aside>
+
+    <nav id="bar" class="ui" aria-label="View" hidden>
+      <button type="button" data-view="front34" aria-keyshortcuts="1"><span>Front</span></button>
+      <button type="button" data-view="side" aria-keyshortcuts="2"><span>Side</span></button>
+      <button type="button" data-view="rear34" aria-keyshortcuts="3"><span>Rear</span></button>
+      <button type="button" data-view="top" aria-keyshortcuts="4"><span>Top</span></button>
+      <button type="button" data-view="wheel" aria-keyshortcuts="5"><span>Wheel</span></button>
+      <button type="button" data-view="cabin" aria-keyshortcuts="6"><span>Cabin</span></button>
+      <button type="button" data-view="seats" aria-keyshortcuts="7"><span>Seats</span></button>
+    </nav>
+  </body>
+</html>

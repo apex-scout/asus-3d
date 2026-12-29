@@ -1,0 +1,21 @@
+{
+  "about": "What can go in each slot. Parts that no slot names are always shown. picker: shown in the setup sheet of the viewer. How to add a part: see README.md.",
+  "slots": {
+    "wing": { "label": "Rear wing", "picker": true, "options": { "gp2": { "label": "GP2", "parts": ["rear_wing"] } } },
+    "front_plate": { "label": "Front plate", "picker": true, "options": { "as_33_us": { "label": "AS 33 US", "parts": ["plate_front"] } } },
+    "splitter": { "label": "Splitter", "options": {} },
+    "diffuser": { "label": "Diffuser", "options": { "gp2": { "label": "GP2", "parts": ["diffuser"] } } },
+    "scoop": { "label": "Bonnet scoop", "options": { "rsi_c6_carbon": { "label": "RSI C6 carbon", "parts": ["scoop"] } } },
+    "bonnet_vents": { "label": "Bonnet vents", "options": { "rsi_c6_carbon": { "label": "RSI C6 carbon", "parts": ["vent_l", "vent_r"] } } },
+    "wheels": {
+      "label": "Wheels",
+      "options": {
+        "protrack_one_anthracite": {
+          "label": "ProTrack ONE, anthracite",
+          "parts": ["wheel_fl", "wheel_fr", "wheel_rl", "wheel_rr", "nuts_fl", "nuts_fr", "nuts_rl", "nuts_rr", "cap_fl", "cap_fr", "cap_rl", "cap_rr"]
+        }
+      }
+    }
+  },
+  "paint": { "pepper_white": { "label": "Pepper White", "material": "paint" } }
+}

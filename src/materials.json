@@ -1,0 +1,1605 @@
+{
+ "_about": "The one material table of the car, by material name, or by part:material where one part differs. src/finish.ts explains the keys. Keys that start with _ are fine tuning for the viewer: _film is how much of the light behind a glass is held back, 0 to 1, _color the colour of a coloured glass or another colour for the viewer, _tone darkens the base colour, _specular, _roughness and _coatRoughness replace the plain key, _double draws both sides, \"inside\" only while the camera is in the car, _inside is the base colour while the camera is in the car, _dirtMap and _dirt lay faint dirt on it, _maps false leaves out maps that are too fine. The names of the maps are keys of the list 'maps' in public/packed/manifest.json, not files in this folder.",
+ "materials": {
+  "paint": {
+   "baseColor": "#e4e1d5",
+   "metallic": 0,
+   "roughness": 0.5,
+   "coat": 1,
+   "coatRoughness": 0.02,
+   "bumpMap": "textures/paint_swirl_bump.png",
+   "scale": 0.4,
+   "normalScale": 0.000007
+  },
+  "decal": {
+   "metallic": 0,
+   "roughness": 0.45,
+   "coat": 0.85,
+   "coatRoughness": 0.05
+  },
+  "paint_black": {
+   "baseColor": "#08090a",
+   "metallic": 0,
+   "roughness": 0.45,
+   "coat": 1,
+   "coatRoughness": 0.025,
+   "bumpMap": "textures/paint_swirl_bump.png",
+   "scale": 0.4,
+   "normalScale": 0.000007,
+   "specular": 0.25
+  },
+  "black_plastic": {
+   "baseColor": "#1e1e21",
+   "metallic": 0,
+   "roughness": 0.52,
+   "coat": 0,
+   "bumpMap": "textures/plastic_grain_bump.png",
+   "scale": 0.1,
+   "normalScale": 0.00005
+  },
+  "rubber": {
+   "baseColor": "#161617",
+   "metallic": 0,
+   "roughness": 0.82,
+   "sheen": 0.03,
+   "bumpMap": "textures/rubber_bump.png",
+   "roughnessMap": "textures/rubber_rough.png",
+   "roughnessMapAmount": 0.22,
+   "scale": 0.12,
+   "normalScale": 0.00014
+  },
+  "rim": {
+   "baseColor": "#aaa9a6",
+   "metallic": 1,
+   "roughness": 0.4,
+   "coat": 0.8,
+   "coatRoughness": 0.08,
+   "bumpMap": "../../parts/wheels/textures/rim_flake_bump.png",
+   "scale": 0.032,
+   "normalScale": 0.000012,
+   "colorMap": "../../parts/wheels/textures/rim_flake_color.png",
+   "_maps": false,
+   "_tone": 0.3,
+   "_roughness": 0.24,
+   "_coatRoughness": 0.05
+  },
+  "disc": {
+   "baseColor": "#f6f7f7",
+   "metallic": 1,
+   "roughness": 0.28,
+   "projection": "uv",
+   "roughnessMapAmount": 0.3,
+   "bumpMap": null,
+   "colorMap": null,
+   "_tone": 1.3
+  },
+  "caliper": {
+   "baseColor": "#b5101a",
+   "metallic": 0,
+   "roughness": 0.36,
+   "coat": 0.7,
+   "coatRoughness": 0.1
+  },
+  "interior": {
+   "baseColor": "#161617",
+   "metallic": 0,
+   "roughness": 0.9
+  },
+  "tyre_fl:rubber": {
+   "bumpMap": "../../parts/wheels/textures/tyre_grain_bump.png",
+   "scale": 0.06,
+   "normalScale": 0.00035
+  },
+  "tyre_fl_letters:rubber": {
+   "roughness": 0.6,
+   "normalScale": 0.00005
+  },
+  "brake_fl_bell:black_plastic": {
+   "baseColor": "#1b1b1d",
+   "metallic": 0.3,
+   "roughness": 0.45,
+   "normalScale": 0
+  },
+  "brake_fl_upright:black_plastic": {
+   "normalScale": 0
+  },
+  "carbon": {
+   "baseColor": "#202022",
+   "metallic": 0,
+   "roughness": 0.38,
+   "coat": 1,
+   "coatRoughness": 0.1,
+   "colorMap": "../../parts/wheels/textures/carbon_weave_color.png",
+   "scale": 0.018,
+   "specular": 0.35,
+   "_tone": 0.55
+  },
+  "decal_silver": {
+   "baseColor": "#c9c4bc",
+   "metallic": 0.5,
+   "roughness": 0.4
+  },
+  "brass": {
+   "baseColor": "#c79a4a",
+   "metallic": 1,
+   "roughness": 0.28
+  },
+  "stud": {
+   "baseColor": "#77716a",
+   "metallic": 0.9,
+   "roughness": 0.4
+  },
+  "steel": {
+   "metallic": 1,
+   "roughness": 0.3
+  },
+  "bobbin": {
+   "baseColor": "#d2cab9",
+   "metallic": 1,
+   "roughness": 0.36
+  },
+  "copper": {
+   "baseColor": "#96593c",
+   "metallic": 0.45,
+   "roughness": 0.6
+  },
+  "rust": {
+   "baseColor": "#33221b",
+   "metallic": 0.1,
+   "roughness": 0.88
+  },
+  "hat": {
+   "baseColor": "#302e2c",
+   "metallic": 0.2,
+   "roughness": 0.62
+  },
+  "pad_blue": {
+   "baseColor": "#1f52a8",
+   "metallic": 0,
+   "roughness": 0.5
+  },
+  "spring_yellow": {
+   "baseColor": "#d6a912",
+   "metallic": 0,
+   "roughness": 0.4,
+   "coat": 0.4,
+   "coatRoughness": 0.2
+  },
+  "collar_purple": {
+   "baseColor": "#5a2a72",
+   "metallic": 0.5,
+   "roughness": 0.4
+  },
+  "cast": {
+   "baseColor": "#55514c",
+   "metallic": 0.4,
+   "roughness": 0.68
+  },
+  "alloy": {
+   "baseColor": "#9a9790",
+   "metallic": 0.9,
+   "roughness": 0.5
+  },
+  "mark_yellow": {
+   "baseColor": "#b3a25c",
+   "metallic": 0,
+   "roughness": 0.8
+  },
+  "mark_red": {
+   "baseColor": "#a8746c",
+   "metallic": 0,
+   "roughness": 0.8
+  },
+  "rim_inner": {
+   "baseColor": "#2f2a26",
+   "metallic": 0.45,
+   "roughness": 0.46
+  },
+  "grime": {
+   "baseColor": "#120e0b",
+   "metallic": 0,
+   "roughness": 0.9
+  },
+  "zinc": {
+   "baseColor": "#8d9196",
+   "metallic": 0.9,
+   "roughness": 0.42
+  },
+  "hose_black": {
+   "baseColor": "#201f1f",
+   "metallic": 0,
+   "roughness": 0.55
+  },
+  "brake_fl_disc:disc": {
+   "colorMap": "../../parts/wheels/textures/disc_front_color.png",
+   "roughnessMap": "../../parts/wheels/textures/disc_front_rough.png"
+  },
+  "brake_fr_disc:disc": {
+   "colorMap": "../../parts/wheels/textures/disc_front_color.png",
+   "roughnessMap": "../../parts/wheels/textures/disc_front_rough.png"
+  },
+  "tyre_fr:rubber": {
+   "bumpMap": "../../parts/wheels/textures/tyre_grain_bump.png",
+   "scale": 0.06,
+   "normalScale": 0.00035
+  },
+  "brake_rl_disc:disc": {
+   "colorMap": "../../parts/wheels/textures/disc_rear_color.png",
+   "roughnessMap": "../../parts/wheels/textures/disc_rear_rough.png"
+  },
+  "tyre_rl:rubber": {
+   "bumpMap": "../../parts/wheels/textures/tyre_grain_bump.png",
+   "scale": 0.06,
+   "normalScale": 0.00035
+  },
+  "brake_rr_disc:disc": {
+   "colorMap": "../../parts/wheels/textures/disc_rear_color.png",
+   "roughnessMap": "../../parts/wheels/textures/disc_rear_rough.png"
+  },
+  "tyre_rr:rubber": {
+   "bumpMap": "../../parts/wheels/textures/tyre_grain_bump.png",
+   "scale": 0.06,
+   "normalScale": 0.00035
+  },
+  "dash_grain": {
+   "baseColor": [
+    0.016,
+    0.0165,
+    0.018
+   ],
+   "roughness": 0.46,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.0007,
+   "scale": 0.072,
+   "projection": "uv"
+  },
+  "smooth_black": {
+   "baseColor": [
+    0.013,
+    0.0135,
+    0.015
+   ],
+   "roughness": 0.42
+  },
+  "recess_black": {
+   "baseColor": [
+    0.006,
+    0.006,
+    0.007
+   ],
+   "roughness": 0.8
+  },
+  "suede": {
+   "baseColor": [
+    0.012,
+    0.012,
+    0.013
+   ],
+   "roughness": 0.95,
+   "sheen": 0.5,
+   "bumpMap": "../../parts/cockpit/textures/suede_bump.png",
+   "normalScale": 0.00028,
+   "scale": 0.045,
+   "specular": 0.3,
+   "colorMap": "../../parts/cockpit/textures/suede_nap.jpg",
+   "projection": "uv"
+  },
+  "suede_yellow": {
+   "baseColor": [
+    0.5,
+    0.33,
+    0.04
+   ],
+   "roughness": 0.6,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.0006,
+   "scale": 0.046,
+   "projection": "uv"
+  },
+  "satin_silver": {
+   "baseColor": [
+    0.42,
+    0.43,
+    0.45
+   ],
+   "metallic": 0.85,
+   "roughness": 0.36
+  },
+  "chrome": {
+   "baseColor": "#e2e4e5",
+   "metallic": 1,
+   "roughness": 0.06
+  },
+  "glass": {
+   "baseColor": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0,
+   "transmission": 1,
+   "_film": 0.3
+  },
+  "leather": {
+   "baseColor": [
+    0.013,
+    0.0125,
+    0.013
+   ],
+   "roughness": 0.48,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.00022,
+   "scale": 0.05,
+   "projection": "uv"
+  },
+  "anodised_red": {
+   "baseColor": [
+    0.27,
+    0.004,
+    0.014
+   ],
+   "metallic": 0.8,
+   "roughness": 0.25,
+   "coat": 0.5
+  },
+  "webbing_red": {
+   "baseColor": [
+    0.4,
+    0.01,
+    0.022
+   ],
+   "roughness": 0.85,
+   "bumpMap": "../../parts/cockpit/textures/fine_bump.png",
+   "normalScale": 0.0002,
+   "scale": 0.03,
+   "projection": "uv"
+  },
+  "satin_grey": {
+   "baseColor": [
+    0.2,
+    0.205,
+    0.215
+   ],
+   "metallic": 0.8,
+   "roughness": 0.4
+  },
+  "display_red": {
+   "baseColor": [
+    0.06,
+    0.002,
+    0.005
+   ],
+   "roughness": 0.12,
+   "coat": 1
+  },
+  "lens_red": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.05,
+   "transmission": 1,
+   "_film": 0.62,
+   "_color": "#3c0206"
+  },
+  "soft_grain": {
+   "baseColor": [
+    0.017,
+    0.0175,
+    0.019
+   ],
+   "roughness": 0.48,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.0003,
+   "scale": 0.044,
+   "projection": "uv"
+  },
+  "stipple": {
+   "baseColor": [
+    0.02,
+    0.0205,
+    0.022
+   ],
+   "roughness": 0.36,
+   "bumpMap": "../../parts/cockpit/textures/stipple_bump.png",
+   "normalScale": 0.0008,
+   "scale": 0.04,
+   "projection": "uv"
+  },
+  "pillar_cloth": {
+   "baseColor": [
+    0.0232,
+    0.0232,
+    0.0252
+   ],
+   "roughness": 0.8,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.0001,
+   "scale": 0.04,
+   "projection": "uv"
+  },
+  "glass_tint": {
+   "baseColor": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0,
+   "transmission": 1,
+   "_film": 0.8
+  },
+  "dash:glass": {
+   "_film": 0.04
+  },
+  "lamp_clear": {
+   "baseColor": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0,
+   "transmission": 1,
+   "_film": 0.05
+  },
+  "lamp_red": {
+   "baseColor": "#8e0c10",
+   "metallic": 0,
+   "roughness": 0.2,
+   "coat": 1,
+   "coatRoughness": 0.02
+  },
+  "lamp_orange": {
+   "baseColor": "#c4560a",
+   "metallic": 0,
+   "roughness": 0.2,
+   "coat": 1,
+   "coatRoughness": 0.02
+  },
+  "gloss_black": {
+   "baseColor": "#08090a",
+   "metallic": 0,
+   "roughness": 0.4,
+   "coat": 1,
+   "coatRoughness": 0.025,
+   "specular": 0.25
+  },
+  "leatherette": {
+   "baseColor": [
+    0.0075,
+    0.0075,
+    0.008
+   ],
+   "metallic": 0,
+   "roughness": 0.42,
+   "coat": 0.3,
+   "coatRoughness": 0.35,
+   "projection": "uv"
+  },
+  "webbing": {
+   "metallic": 0,
+   "roughness": 0.7,
+   "sheen": 0.4,
+   "projection": "uv",
+   "_tone": 0.55
+  },
+  "webbing_thread": {
+   "baseColor": [
+    0.275,
+    0.003,
+    0.008
+   ],
+   "roughness": 0.8
+  },
+  "powder_black": {
+   "baseColor": [
+    0.01,
+    0.01,
+    0.011
+   ],
+   "metallic": 0,
+   "roughness": 0.6,
+   "bumpMap": "textures/plastic_grain_bump.png",
+   "scale": 0.05,
+   "normalScale": 0.00003
+  },
+  "inner_paint": {
+   "baseColor": "#e4e1d5",
+   "metallic": 0,
+   "roughness": 0.45,
+   "_inside": "#bdbcb6",
+   "_dirtMap": "textures/dust_mask.png",
+   "_dirt": 0.22
+  },
+  "headliner": {
+   "baseColor": [
+    0.075,
+    0.0745,
+    0.076
+   ],
+   "roughness": 0.96,
+   "bumpMap": "../../parts/cockpit/textures/lining_bump.png",
+   "normalScale": 0.00007,
+   "scale": 0.09,
+   "colorMap": "../../parts/cockpit/textures/lining_nap.jpg"
+  },
+  "carpet": {
+   "baseColor": [
+    0.038,
+    0.037,
+    0.0365
+   ],
+   "roughness": 0.98,
+   "colorMap": "../../parts/seats/textures/carpet_tint.png",
+   "bumpMap": "../../parts/seats/textures/carpet_bump.png",
+   "normalScale": 0.0008,
+   "scale": 0.3,
+   "projection": "box"
+  },
+  "felt": {
+   "baseColor": [
+    0.12,
+    0.116,
+    0.105
+   ],
+   "roughness": 0.95
+  },
+  "shell": {
+   "baseColor": [
+    0.006,
+    0.006,
+    0.007
+   ],
+   "roughness": 0.36
+  },
+  "bracket": {
+   "baseColor": [
+    0.006,
+    0.006,
+    0.006
+   ],
+   "roughness": 0.42
+  },
+  "thread": {
+   "baseColor": [
+    0.012,
+    0.012,
+    0.013
+   ],
+   "roughness": 0.8
+  },
+  "door_cards:paint_black": {
+   "_double": true
+  },
+  "door_glass_l:glass_tint": {
+   "_film": 0.62
+  },
+  "door_glass_r:glass_tint": {
+   "_film": 0.62
+  },
+  "lens_clear": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.02,
+   "transmission": 1,
+   "ior": 1.5,
+   "_film": 0.03
+  },
+  "lens_smoke": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.03,
+   "transmission": 1,
+   "_film": 0.6
+  },
+  "amber": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.08,
+   "transmission": 1,
+   "_film": 0.55,
+   "_color": "#d9730f"
+  },
+  "reflex_red": {
+   "baseColor": "#8a050b",
+   "roughness": 0.35,
+   "coat": 0.4,
+   "coatRoughness": 0.05,
+   "_tone": 0.42
+  },
+  "reflector": {
+   "baseColor": [
+    0.86,
+    0.87,
+    0.88
+   ],
+   "metallic": 1,
+   "roughness": 0.1
+  },
+  "bezel": {
+   "baseColor": "#0b0c0e",
+   "roughness": 0.3,
+   "coat": 0.6,
+   "coatRoughness": 0.12
+  },
+  "satin": {
+   "baseColor": "#4a4c50",
+   "metallic": 0.8,
+   "roughness": 0.36
+  },
+  "red": {
+   "baseColor": "#c40f1c",
+   "roughness": 0.62
+  },
+  "stitch": {
+   "baseColor": [
+    0.16,
+    0.035,
+    0.03
+   ],
+   "roughness": 0.8
+  },
+  "lamp_amber": {
+   "baseColor": "#c4650f",
+   "roughness": 0.3
+  },
+  "seat_logo": {
+   "baseColor": [
+    0.584,
+    0.604,
+    0.631
+   ],
+   "roughness": 0.55
+  },
+  "plate": {
+   "baseColor": "#ffffff",
+   "roughness": 0.35
+  },
+  "dial_white": {
+   "baseColor": [
+    0.72,
+    0.74,
+    0.75
+   ],
+   "roughness": 0.6
+  },
+  "dial_orange": {
+   "baseColor": [
+    0.85,
+    0.16,
+    0.01
+   ],
+   "roughness": 0.45
+  },
+  "decal_yellow": {
+   "baseColor": [
+    0.78,
+    0.5,
+    0.02
+   ],
+   "roughness": 0.5
+  },
+  "decal_red": {
+   "baseColor": [
+    0.55,
+    0.012,
+    0.02
+   ],
+   "roughness": 0.45
+  },
+  "decal_white": {
+   "baseColor": [
+    0.75,
+    0.76,
+    0.77
+   ],
+   "roughness": 0.45
+  },
+  "decal_black": {
+   "baseColor": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "roughness": 0.5
+  },
+  "label_yellow": {
+   "baseColor": [
+    0.888,
+    0.578,
+    0.005
+   ],
+   "roughness": 0.6,
+   "_color": "#f2dd10"
+  },
+  "label_black": {
+   "baseColor": [
+    0.003,
+    0.003,
+    0.003
+   ],
+   "roughness": 0.6
+  },
+  "label_white": {
+   "baseColor": [
+    0.815,
+    0.815,
+    0.791
+   ],
+   "roughness": 0.6
+  },
+  "dial_face": {
+   "baseColor": [
+    0.012,
+    0.013,
+    0.014
+   ],
+   "roughness": 0.55
+  },
+  "dial_grey": {
+   "baseColor": [
+    0.2,
+    0.205,
+    0.21
+   ],
+   "roughness": 0.6
+  },
+  "dial_dim": {
+   "baseColor": [
+    0.045,
+    0.047,
+    0.052
+   ],
+   "roughness": 0.6
+  },
+  "dial_red": {
+   "baseColor": [
+    0.5,
+    0.012,
+    0.012
+   ],
+   "roughness": 0.5
+  },
+  "gauge_face": {
+   "baseColor": [
+    0.004,
+    0.009,
+    0.011
+   ],
+   "roughness": 0.35
+  },
+  "dial_teal": {
+   "baseColor": [
+    0.12,
+    0.3,
+    0.32
+   ],
+   "roughness": 0.5
+  },
+  "dial_teal_dim": {
+   "baseColor": [
+    0.03,
+    0.085,
+    0.095
+   ],
+   "roughness": 0.5
+  },
+  "rev_face": {
+   "baseColor": [
+    0.03,
+    0.031,
+    0.033
+   ],
+   "roughness": 0.6
+  },
+  "lcd": {
+   "baseColor": [
+    0.2,
+    0.25,
+    0.22
+   ],
+   "roughness": 0.25
+  },
+  "lamp": {
+   "baseColor": [
+    0.687,
+    0.694,
+    0.672
+   ],
+   "roughness": 0.35
+  },
+  "plate_white": {
+   "baseColor": "#eceded",
+   "roughness": 0.35
+  },
+  "plate_blue": {
+   "baseColor": "#164f9e",
+   "roughness": 0.35
+  },
+  "plate_yellow": {
+   "baseColor": "#e6c51c",
+   "roughness": 0.35
+  },
+  "liner_felt": {
+   "baseColor": [
+    0.008,
+    0.008,
+    0.009
+   ],
+   "roughness": 0.96
+  },
+  "lens_head": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.02,
+   "transmission": 1,
+   "ior": 1.5,
+   "specular": 0.4,
+   "_film": 0.03
+  },
+  "lens_eye": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.02,
+   "transmission": 1,
+   "ior": 1.7,
+   "_film": 0.2,
+   "_color": "#1a1c1e"
+  },
+  "lamp_head_black": {
+   "baseColor": "#040405",
+   "roughness": 0.4,
+   "specular": 0.25,
+   "coat": 0.15,
+   "coatRoughness": 0.2
+  },
+  "lamp_head_disc": {
+   "baseColor": "#030304",
+   "roughness": 0.3,
+   "specular": 0.2,
+   "coat": 1,
+   "coatRoughness": 0.02
+  },
+  "lamp_head_flute": {
+   "baseColor": "#4a4d51",
+   "metallic": 0.75,
+   "roughness": 0.28
+  },
+  "lamp_head_chrome": {
+   "baseColor": "#e9ebec",
+   "metallic": 1,
+   "roughness": 0.04
+  },
+  "lamp_head_line": {
+   "baseColor": "#d8dbdd",
+   "metallic": 1,
+   "roughness": 0.12
+  },
+  "lamp_head_stud": {
+   "baseColor": "#4b525a",
+   "metallic": 0.7,
+   "roughness": 0.2,
+   "coat": 1,
+   "coatRoughness": 0.06
+  },
+  "lamp_head_bowl": {
+   "baseColor": [
+    0.27,
+    0.31,
+    0.36
+   ],
+   "metallic": 1,
+   "roughness": 0.42,
+   "_tone": 0.9
+  },
+  "lamp_head_plate": {
+   "baseColor": "#c9ccce",
+   "metallic": 0.95,
+   "roughness": 0.24
+  },
+  "lamp_head_rim": {
+   "baseColor": "#4a4d51",
+   "metallic": 0.7,
+   "roughness": 0.12
+  },
+  "lamp_head_cup": {
+   "baseColor": [
+    0.8,
+    0.81,
+    0.83
+   ],
+   "metallic": 1,
+   "roughness": 0.1,
+   "_tone": 1
+  },
+  "lamp_head_amber": {
+   "baseColor": [
+    0.92,
+    0.31,
+    0.08
+   ],
+   "metallic": 0.85,
+   "roughness": 0.18,
+   "_tone": 0.88
+  },
+  "lens_tail": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.02,
+   "transmission": 1,
+   "ior": 1.5,
+   "specular": 0.4,
+   "_film": 0.03
+  },
+  "lamp_tail_red": {
+   "baseColor": [
+    0.19,
+    0.006,
+    0.018
+   ],
+   "metallic": 0.35,
+   "roughness": 0.34,
+   "specular": 0.25,
+   "coat": 0.12,
+   "coatRoughness": 0.14,
+   "_tone": 0.55
+  },
+  "lamp_tail_bar": {
+   "baseColor": [
+    0.5,
+    0.01,
+    0.025
+   ],
+   "roughness": 0.28,
+   "coat": 0.3,
+   "coatRoughness": 0.08,
+   "_tone": 0.7
+  },
+  "lamp_tail_mirror": {
+   "baseColor": [
+    0.76,
+    0.016,
+    0.03
+   ],
+   "metallic": 1,
+   "roughness": 0.12,
+   "_tone": 0.9
+  },
+  "lamp_tail_dark": {
+   "baseColor": [
+    0.03,
+    0.0025,
+    0.005
+   ],
+   "roughness": 0.4,
+   "specular": 0.2,
+   "coat": 0.08,
+   "coatRoughness": 0.08,
+   "_tone": 0.7
+  },
+  "lamp_tail_black": {
+   "baseColor": "#040405",
+   "roughness": 0.36,
+   "specular": 0.25,
+   "coat": 0.25,
+   "coatRoughness": 0.26
+  },
+  "lamp_tail_ring": {
+   "baseColor": "#43474b",
+   "metallic": 0.9,
+   "roughness": 0.12
+  },
+  "lamp_tail_rings": {
+   "baseColor": [
+    0.38,
+    0.39,
+    0.41
+   ],
+   "metallic": 1,
+   "roughness": 0.1
+  },
+  "lamp_tail_edge": {
+   "baseColor": "#4c5054",
+   "metallic": 1,
+   "roughness": 0.3
+  },
+  "lamp_tail_deep": {
+   "baseColor": [
+    0.14,
+    0.004,
+    0.007
+   ],
+   "metallic": 1,
+   "roughness": 0.22,
+   "_tone": 0.7
+  },
+  "lens_fog": {
+   "baseColor": [
+    0,
+    0,
+    0
+   ],
+   "roughness": 0.02,
+   "transmission": 1,
+   "ior": 1.5,
+   "specular": 0.25,
+   "_film": 0.03
+  },
+  "lamp_fog_red": {
+   "baseColor": [
+    0.52,
+    0.007,
+    0.022
+   ],
+   "metallic": 0.6,
+   "roughness": 0.22,
+   "coat": 0.12,
+   "coatRoughness": 0.04,
+   "_tone": 0.56
+  },
+  "lamp_fog_cup": {
+   "baseColor": [
+    0.9,
+    0.91,
+    0.92
+   ],
+   "metallic": 1,
+   "roughness": 0.1,
+   "_tone": 0.9
+  },
+  "lamp_fog_cup_red": {
+   "baseColor": [
+    0.66,
+    0.008,
+    0.022
+   ],
+   "metallic": 0.7,
+   "roughness": 0.3,
+   "coat": 0.3,
+   "coatRoughness": 0.03,
+   "_tone": 0.52
+  },
+  "lamp_fog_frame": {
+   "baseColor": "#2b2b2f",
+   "metallic": 0,
+   "roughness": 0.46,
+   "coat": 0,
+   "bumpMap": "textures/plastic_grain_bump.png",
+   "scale": 0.1,
+   "normalScale": 0.00005,
+   "specular": 1
+  },
+  "windscreen:black_plastic": {
+   "baseColor": "#050506",
+   "roughness": 0.4,
+   "specular": 0.25,
+   "coat": 1,
+   "coatRoughness": 0.02,
+   "bumpMap": null
+  },
+  "scoop:carbon": {
+   "baseColor": "#5a5a5a",
+   "metallic": 0,
+   "roughness": 0.5,
+   "specular": 0,
+   "coat": 1,
+   "coatRoughness": 0.02,
+   "colorMap": "../../parts/body/bonnet/carbon_weave.png",
+   "projection": "uv",
+   "_tone": 1,
+   "_coatRoughness": 0.12
+  },
+  "carbon_satin": {
+   "baseColor": "#a8a8a8",
+   "metallic": 0,
+   "roughness": 0.6,
+   "specular": 0.06,
+   "coat": 0,
+   "coatRoughness": 0.25,
+   "colorMap": "../../parts/body/bonnet/carbon_weave_satin.png",
+   "projection": "uv",
+   "_tone": 1,
+   "_specular": 0.3
+  },
+  "cowl:black_plastic": {
+   "baseColor": "#1d1d20",
+   "roughness": 0.5,
+   "normalScale": 0.55,
+   "projection": "uv",
+   "bumpMap": null
+  },
+  "cowl:interior": {
+   "baseColor": "#060606"
+  },
+  "wipers:black_plastic": {
+   "baseColor": "#17171a",
+   "roughness": 0.45,
+   "bumpMap": null
+  },
+  "washer_jet_l:black_plastic": {
+   "baseColor": "#111113",
+   "roughness": 0.4,
+   "bumpMap": null
+  },
+  "washer_jet_r:black_plastic": {
+   "baseColor": "#111113",
+   "roughness": 0.4,
+   "bumpMap": null
+  },
+  "scoop:paint": {
+   "_open": 0.38
+  },
+  "scoop:interior": {
+   "baseColor": "#060606"
+  },
+  "vent_l:interior": {
+   "baseColor": "#020202",
+   "specular": 0.1,
+   "roughness": 1
+  },
+  "vent_r:interior": {
+   "baseColor": "#020202",
+   "specular": 0.1,
+   "roughness": 1
+  },
+  "quarter_glass_l:glass_tint": {
+   "ior": 1.27,
+   "_film": 0.7
+  },
+  "quarter_glass_r:glass_tint": {
+   "ior": 1.27,
+   "_film": 0.7
+  },
+  "door_glass_l:glass": {
+   "ior": 1.27
+  },
+  "door_glass_r:glass": {
+   "ior": 1.27
+  },
+  "grille_satin": {
+   "baseColor": "#43454a",
+   "metallic": 0,
+   "roughness": 0.42
+  },
+  "radiator": {
+   "baseColor": "#4a4c50",
+   "metallic": 0.2,
+   "roughness": 0.55
+  },
+  "alloy_cast": {
+   "baseColor": "#cfd1d3",
+   "metallic": 0.3,
+   "roughness": 0.45
+  },
+  "boot_lid:paint": {
+   "_double": "inside"
+  },
+  "boot_lid:black_plastic": {
+   "_double": "inside"
+  },
+  "lamp_fog_deep": {
+   "baseColor": [
+    0.2,
+    0.004,
+    0.007
+   ],
+   "metallic": 0.6,
+   "roughness": 0.2,
+   "specular": 0.4,
+   "_tone": 0.7
+  },
+  "lamp_tail_block": {
+   "baseColor": [
+    0.43,
+    0.008,
+    0.018
+   ],
+   "metallic": 1,
+   "roughness": 0.14,
+   "_tone": 0.8
+  },
+  "lamp_head_amber_pale": {
+   "baseColor": [
+    0.84,
+    0.6,
+    0.38
+   ],
+   "metallic": 0.95,
+   "roughness": 0.16,
+   "_tone": 0.95
+  },
+  "lamp_tail_halo": {
+   "baseColor": [
+    0.11,
+    0.115,
+    0.12
+   ],
+   "metallic": 1,
+   "roughness": 0.18
+  },
+  "lamp_tail_rings_c": {
+   "baseColor": [
+    0.15,
+    0.155,
+    0.16
+   ],
+   "metallic": 1,
+   "roughness": 0.14
+  },
+  "lamp_tail_rings_b": {
+   "baseColor": [
+    0.26,
+    0.265,
+    0.275
+   ],
+   "metallic": 1,
+   "roughness": 0.12
+  },
+  "lamp_tail_wine": {
+   "baseColor": [
+    0.115,
+    0.006,
+    0.017
+   ],
+   "roughness": 0.4,
+   "specular": 0.3,
+   "coat": 0.15,
+   "coatRoughness": 0.12,
+   "_tone": 0.4
+  },
+  "lamp_head_amber_deep": {
+   "baseColor": [
+    0.86,
+    0.17,
+    0.02
+   ],
+   "metallic": 0.75,
+   "roughness": 0.2,
+   "_tone": 0.85
+  },
+  "lamp_head_letter": {
+   "baseColor": "#6c7073",
+   "metallic": 0.8,
+   "roughness": 0.36
+  },
+  "lamp_head_barrel": {
+   "baseColor": "#eef0f1",
+   "metallic": 1,
+   "roughness": 0.08,
+   "_tone": 0.85
+  },
+  "vent_l:carbon": {
+   "baseColor": "#6a6a6a",
+   "metallic": 0,
+   "roughness": 0.5,
+   "specular": 0.05,
+   "coat": 0.12,
+   "coatRoughness": 0.06,
+   "colorMap": "../../parts/body/bonnet/carbon_weave_satin.png",
+   "projection": "uv",
+   "_tone": 1,
+   "_coatRoughness": 0.2
+  },
+  "vent_r:carbon": {
+   "baseColor": "#6a6a6a",
+   "metallic": 0,
+   "roughness": 0.5,
+   "specular": 0.05,
+   "coat": 0.12,
+   "coatRoughness": 0.06,
+   "colorMap": "../../parts/body/bonnet/carbon_weave_satin.png",
+   "projection": "uv",
+   "_tone": 1,
+   "_coatRoughness": 0.2
+  },
+  "rubber_tread": {
+   "baseColor": "#1d1d1e",
+   "metallic": 0,
+   "roughness": 0.8,
+   "bumpMap": "../../parts/wheels/textures/tyre_grain_bump.png",
+   "scale": 0.06,
+   "normalScale": 0.00035,
+   "specular": 0.7
+  },
+  "rubber_sidewall": {
+   "metallic": 0,
+   "roughness": 0.5,
+   "projection": "uv",
+   "specular": 0.7
+  },
+  "rubber_letters": {
+   "baseColor": "#38393b",
+   "metallic": 0,
+   "roughness": 0.4,
+   "specular": 0.9
+  },
+  "arch_front_l:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "arch_front_r:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "arch_rear_l:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "arch_rear_r:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "sill_foot_l:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "sill_foot_r:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "lip_front:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "bumper_trim:black_plastic": {
+   "baseColor": "#151516",
+   "roughness": 0.48,
+   "specular": 0.7,
+   "_color": "#2f3032",
+   "_specular": 1,
+   "_roughness": 0.52
+  },
+  "grille_edge": {
+   "baseColor": "#545557",
+   "metallic": 0,
+   "roughness": 0.34,
+   "_tone": 0.7
+  },
+  "grille_flank": {
+   "baseColor": "#2a2b2c",
+   "metallic": 0,
+   "roughness": 0.5
+  },
+  "cooler_dark": {
+   "baseColor": "#262524",
+   "metallic": 0,
+   "roughness": 0.6
+  },
+  "gap_shade": {
+   "baseColor": "#26221d",
+   "roughness": 0.95,
+   "specular": 0.3
+  },
+  "lamp_head_inner": {
+   "baseColor": [
+    0.28,
+    0.315,
+    0.38
+   ],
+   "metallic": 0.8,
+   "roughness": 0.34,
+   "specular": 0.6,
+   "colorMap": "../../parts/body/lamps/bowl_sheen.png",
+   "projection": "uv",
+   "scale": 0.22,
+   "_tone": 0.55
+  },
+  "lamp_head_satin": {
+   "baseColor": "#595d62",
+   "metallic": 0.85,
+   "roughness": 0.36
+  },
+  "lamp_tail_smoke": {
+   "baseColor": "#34383d",
+   "metallic": 0.6,
+   "roughness": 0.32,
+   "specular": 0.5,
+   "coat": 0.3,
+   "coatRoughness": 0.2
+  },
+  "lamp_fog_cup_clear": {
+   "baseColor": [
+    0.7,
+    0.71,
+    0.72
+   ],
+   "metallic": 1,
+   "roughness": 0.16,
+   "_tone": 0.95
+  },
+  "seat_l:suede": {
+   "baseColor": [
+    0.044,
+    0.042,
+    0.041
+   ],
+   "roughness": 0.95,
+   "sheen": 0.5,
+   "specular": 0.3,
+   "colorMap": "../../parts/seats/textures/seat_suede_tint.png",
+   "bumpMap": "../../parts/seats/textures/seat_suede_bump.png",
+   "normalScale": 0.0003,
+   "scale": 0.2,
+   "projection": "uv"
+  },
+  "seat_r:suede": {
+   "baseColor": [
+    0.044,
+    0.042,
+    0.041
+   ],
+   "roughness": 0.95,
+   "sheen": 0.5,
+   "specular": 0.3,
+   "colorMap": "../../parts/seats/textures/seat_suede_tint.png",
+   "bumpMap": "../../parts/seats/textures/seat_suede_bump.png",
+   "normalScale": 0.0003,
+   "scale": 0.2,
+   "projection": "uv"
+  },
+  "floor_mat": {
+   "specular": 0.2,
+   "_specular": 1
+  },
+  "floor_mat_edge": {
+   "specular": 0.35,
+   "_specular": 1
+  },
+  "roof_console:pillar_cloth": {
+   "baseColor": [
+    0.075,
+    0.074,
+    0.076
+   ],
+   "roughness": 0.8,
+   "bumpMap": "../../parts/cockpit/textures/leather_bump.png",
+   "normalScale": 0.0001,
+   "scale": 0.04,
+   "projection": "uv"
+  },
+  "felt_grey": {
+   "baseColor": "#8b8880",
+   "roughness": 0.92
+  },
+  "inner_paint_sealer": {
+   "baseColor": "#eae7dd",
+   "roughness": 0.6,
+   "_inside": "#c2c0b6"
+  },
+  "inner_paint_dirt": {
+   "baseColor": "#6e6454",
+   "roughness": 0.95
+  },
+  "plug_red": {
+   "baseColor": "#6a1420",
+   "roughness": 0.45
+  },
+  "plug_amber": {
+   "baseColor": "#b5631c",
+   "roughness": 0.4
+  },
+  "tank_cast": {
+   "baseColor": "#d2d2d0",
+   "metallic": 0,
+   "roughness": 0.5
+  },
+  "tow_strap:webbing": {
+   "_tone": 0.9
+  },
+  "boot_lining": {
+   "baseColor": [
+    0.06,
+    0.06,
+    0.06
+   ],
+   "metallic": 0,
+   "roughness": 0.6,
+   "bumpMap": "textures/plastic_grain_bump.png",
+   "scale": 0.1,
+   "normalScale": 0.00012,
+   "_double": "inside"
+  },
+  "triangle_red": {
+   "baseColor": [
+    0.27,
+    0.012,
+    0.028
+   ],
+   "metallic": 0,
+   "roughness": 0.5
+  },
+  "pump_green": {
+   "baseColor": "#3d7440",
+   "metallic": 0,
+   "roughness": 0.5
+  },
+  "webbing_worn": {
+   "metallic": 0,
+   "roughness": 0.75,
+   "sheen": 0.1
+  },
+  "plate_black": {
+   "baseColor": "#101113",
+   "metallic": 0,
+   "roughness": 0.6,
+   "specular": 0.5
+  },
+  "cap_beige": {
+   "baseColor": "#b39d7c",
+   "metallic": 0.3,
+   "roughness": 0.42
+  },
+  "windscreen:gloss_black": {
+   "_double": "inside"
+  },
+  "windscreen:interior": {
+   "baseColor": "#242321"
+  },
+  "lamp_tail_spark": {
+   "baseColor": [
+    0.33,
+    0.006,
+    0.02
+   ],
+   "metallic": 0.9,
+   "roughness": 0.2,
+   "_tone": 0.56
+  },
+  "exhaust_tip": {
+   "baseColor": "#77726d",
+   "metallic": 0.85,
+   "roughness": 0.38
+  },
+  "exhaust_soot": {
+   "baseColor": "#39332e",
+   "metallic": 0.25,
+   "roughness": 0.75
+  }
+ }
+}
